@@ -1,0 +1,10 @@
+{
+  "name": "QuantBuild",
+  "short_name": "QuantBuild",
+  "description": "Photo estimates for delivered construction materials and wall material usage",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f4f0",
+  "theme_color": "#d97706",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
